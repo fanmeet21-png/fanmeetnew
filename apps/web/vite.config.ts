@@ -7,6 +7,10 @@ export default defineConfig({
   resolve: {
     alias: {
       '@': path.resolve(__dirname, 'src'),
+      '@fanmeet/ui': path.resolve(__dirname, '../../packages/ui/src'),
+      '@fanmeet/theme': path.resolve(__dirname, '../../packages/theme/src'),
+      '@fanmeet/utils': path.resolve(__dirname, '../../packages/utils/src'),
+      '@fanmeet/api-types': path.resolve(__dirname, '../../packages/api-types/src'),
     },
   },
   server: {

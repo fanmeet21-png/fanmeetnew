@@ -16,7 +16,7 @@ const highlightStats = [
 ];
 
 export function AuthPage() {
-  const [mode] = useState<'login' | 'signup'>('login');
+  const [mode, setMode] = useState<'login' | 'signup'>('login');
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [formError, setFormError] = useState('');

@@ -1,5 +1,5 @@
 import type { Config } from 'tailwindcss';
-import { fanmeetTailwindPreset } from '@fanmeet/theme';
+import { fanmeetTailwindPreset } from '../../packages/theme/src';
 
 const config: Config = {
   content: [

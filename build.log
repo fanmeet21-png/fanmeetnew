@@ -1,0 +1,30 @@
+
+> @fanmeet/web@0.1.0 build
+> tsc -p tsconfig.json && vite build
+
+[36mvite v5.4.8 [32mbuilding for production...[36m[39m
+transforming...
+[32m✓[39m 30 modules transformed.
+[31mx[39m Build failed in 2.43s
+[31merror during build:
+[31m[vite:css] [postcss] Cannot find module '@fanmeet/theme'
+Require stack:
+- D:\fanmeetfive1900\apps\web\tailwind.config.ts[31m
+file: [36mD:/fanmeetfive1900/apps/web/src/index.css:undefined:NaN[31m
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1225:15)
+    at Function.resolve (node:internal/modules/helpers:146:19)
+    at _resolve (D:\fanmeetfive1900\node_modules\jiti\dist\jiti.js:1:246378)
+    at jiti (D:\fanmeetfive1900\node_modules\jiti\dist\jiti.js:1:249092)
+    at D:\fanmeetfive1900\apps\web\tailwind.config.ts:2:14
+    at evalModule (D:\fanmeetfive1900\node_modules\jiti\dist\jiti.js:1:251913)
+    at jiti (D:\fanmeetfive1900\node_modules\jiti\dist\jiti.js:1:249841)
+    at D:\fanmeetfive1900\node_modules\tailwindcss\lib\lib\load-config.js:51:30
+    at loadConfig (D:\fanmeetfive1900\node_modules\tailwindcss\lib\lib\load-config.js:58:6)
+    at getTailwindConfig (D:\fanmeetfive1900\node_modules\tailwindcss\lib\lib\setupTrackingContext.js:71:116)[39m
+npm error Lifecycle script `build` failed with error:
+npm error code 1
+npm error path D:\fanmeetfive1900\apps\web
+npm error workspace @fanmeet/web@0.1.0
+npm error location D:\fanmeetfive1900\apps\web
+npm error command failed
+npm error command C:\WINDOWS\system32\cmd.exe /d /s /c tsc -p tsconfig.json && vite build
